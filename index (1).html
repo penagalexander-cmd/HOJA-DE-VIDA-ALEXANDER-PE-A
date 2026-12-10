@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alexander Peña Gaitán · Analista de calidades de café</title>
+<meta name="description" content="Hoja de vida de Alexander Peña Gaitán, analista de calidades de café: evaluación física y sensorial, catación, pergamino y excelso.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F2F3EA; --surface:#FFFFFF; --text:#2B1D14; --muted:#5E5348; --line:#D9D6C6;
+  --verde:#3F5E33; --cereza:#9E2F28; --oro:#B5851F; --on:#FFFFFF;
+  color-scheme:light; box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#1A1411; --surface:#251D18; --text:#EFE7DC; --muted:#B5A898; --line:#3D322A;
+    --verde:#5C8049; --cereza:#B9443A; --oro:#C9972E; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1A1411; --surface:#251D18; --text:#EFE7DC; --muted:#B5A898; --line:#3D322A;
+  --verde:#5C8049; --cereza:#B9443A; --oro:#C9972E; color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.6 "Work Sans",system-ui,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 3rem}
+h1,h2,h3{font-family:"Bitter",Georgia,serif;line-height:1.15;margin:0}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+.tema{position:absolute;top:calc(1rem + env(safe-area-inset-top,0px));right:1rem;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:2rem;padding:.4rem .9rem;font:inherit;font-size:.9rem;cursor:pointer}
+header{display:flex;gap:2rem;align-items:center;padding:3rem 0 2rem;flex-wrap:wrap}
+.foto{width:9.5rem;height:9.5rem;border-radius:50%;object-fit:cover;object-position:center 20%;border:5px solid var(--surface);box-shadow:0 0 0 3px var(--verde)}
+header h1{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:800;letter-spacing:-.01em}
+.oficio{font-size:1.2rem;color:var(--verde);font-weight:600;margin:.35rem 0 .8rem}
+.contacto{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;color:var(--muted);font-size:.98rem}
+.contacto a{text-decoration-color:var(--oro);text-underline-offset:3px}
+.resumen{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin-bottom:3rem}
+.caja{color:var(--on);padding:1.4rem 1.3rem;border-radius:.4rem 1.4rem .4rem 1.4rem}
+.caja h3{font-size:1.2rem;margin-bottom:.4rem}
+.caja p{margin:0;font-size:.98rem;line-height:1.45}
+.c1{background:var(--verde)}.c2{background:var(--cereza)}.c3{background:var(--oro);color:#2B1D14}
+section{margin-bottom:3rem}
+section>h2{font-size:1.6rem;margin-bottom:1.2rem;padding-bottom:.4rem;border-bottom:3px solid var(--oro);display:inline-block}
+.perfil{max-width:70ch;color:var(--text)}
+.linea{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+.linea li{position:relative;padding:0 0 1.8rem 1.6rem;max-width:72ch}
+.linea li::before{content:"";position:absolute;left:-.6rem;top:.35rem;width:1rem;height:1.3rem;border-radius:50%;background:var(--cereza);box-shadow:inset .18rem 0 0 -.05rem var(--bg)}
+.anios{font-weight:600;color:var(--cereza);font-size:.95rem}
+.linea h3{font-size:1.2rem;margin:.15rem 0}
+.empresa{color:var(--muted);font-size:.95rem;margin-bottom:.4rem}
+.linea p{margin:0}
+.estudios{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}
+.est,.ref{background:var(--surface);border:1px solid var(--line);border-radius:.5rem;padding:1rem 1.2rem}
+.est h3,.ref h3{font-size:1.05rem;margin-bottom:.25rem}
+.est p,.ref p{margin:0;color:var(--muted);font-size:.95rem}
+footer{text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:1.5rem}
+@media (max-width:600px){header{flex-direction:column;text-align:center;padding-top:3.5rem}.contacto{justify-content:center}}
+@media (prefers-reduced-motion:no-preference){.foto{animation:aparece .7s ease-out}@keyframes aparece{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<button class="tema" id="tema" type="button" aria-label="Cambiar entre modo claro y oscuro">Modo oscuro</button>
+<div class="wrap">
+  <header>
+    <img class="foto" src="foto.jpg" alt="Foto de Alexander Peña Gaitán">
+    <div>
+      <h1>Alexander Peña Gaitán</h1>
+      <p class="oficio">Analista de calidades de café</p>
+      <div class="contacto">
+        <a href="mailto:pena.galexander@gmail.com">pena.galexander@gmail.com</a>
+        <a href="tel:+573157457227">315 745 72 27</a>
+        <span>Licencia de conducción C1 / A1</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="resumen">
+    <div class="caja c1"><h3>Analista de calidades</h3><p>Evaluación física y sensorial de café pergamino y excelso.</p></div>
+    <div class="caja c2"><h3>Catación y compras</h3><p>Compra de cafés especiales y exóticos con trazabilidad de lotes.</p></div>
+    <div class="caja c3"><h3>Calidades y logística</h3><p>Recepción, inventarios, báscula camionera y despachos conformes.</p></div>
+  </div>
+
+  <section>
+    <h2>Perfil laboral</h2>
+    <p class="perfil">Profesional con experiencia en el control de calidad y logística en planta, encargado del ingreso, inspección y verificación de materias primas y productos terminados. Realiza análisis físicos y sensoriales para asegurar el cumplimiento de los estándares de calidad, tanto en procesos de recepción como de producción y despacho. Supervisa el manejo y arrume de mercancía, coordinando personal durante las etapas de carga y descarga. Responsable del control de peso, sellos, registro fotográfico y documentación para asegurar despachos eficientes y conforme a los requerimientos del cliente y normativas vigentes.</p>
+  </section>
+
+  <section>
+    <h2>Experiencia laboral</h2>
+    <ol class="linea">
+      <li><span class="anios">2025 – 2026</span><h3>Analista de calidades</h3><div class="empresa">Cofinet</div>
+        <p>Evaluación física y sensorial de café en pergamino y excelso, tostión, catación y verificación de estándares de calidad. Compras de cafés especiales (exóticos), trazabilidad de lotes y compra FOB (lavados regionales y regionales plus). Registro de resultados en plataformas y formatos internos, y coordinación con áreas operativas y logísticas para cumplir los requisitos del cliente.</p></li>
+      <li><span class="anios">2017 – 2020</span><h3>Calidades y administrativo</h3><div class="empresa">Coffeegold</div>
+        <p>Recibo y calidades de materias primas, catación, análisis físicos, mezclas e inventarios. Manejo de personal y de báscula camionera, ingreso a plataformas internas, desplazamiento a otras ciudades para recepción en zonas de cargue, control físico y pago de fletes a transportadores.</p></li>
+      <li><span class="anios">2008 – 2014</span><h3>Auxiliar de calidades y administrativo</h3><div class="empresa">CONAFE – Cooperativa Nacional Cafetera</div>
+        <p>Análisis de compra, identificación y valoración de calidades, muestreo y mezclas, inventarios y entrega a clientes. Manejo de básculas camioneras y del personal de recepción y envíos. Traslado a diferentes zonas del país dirigiendo grandes operaciones de cargue y descargue de excelso, pasillas y consumos.</p></li>
+      <li><span class="anios">2004 – 2008</span><h3>Auxiliar de calidades</h3><div class="empresa">Cooperativa Nacional Cafetera Agrícola de Manzanares</div>
+        <p>Recepción de materias primas, análisis físico y calidades, inventarios, manejo de bodega y producción, despacho de producto, documentación, registro fotográfico y sellado de seguridad del despacho final.</p></li>
+      <li><span class="anios">2002 – 2004</span><h3>Auxiliar administrativo</h3><div class="empresa">Cooperativa Nacional Cafetera Agrícola de Santander</div>
+        <p>Labores administrativas y operativas, manejo de máquinas de producción como trilladoras, catadoras y seleccionadoras de café. Recepción de café pergamino, despacho de excelsos y subproductos, manejo de personal, inventarios, mezclas y repeso.</p></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Estudios</h2>
+    <div class="estudios">
+      <div class="est"><h3>Evaluación de calidad física del café</h3><p>SENA, Pereira · 2020</p></div>
+      <div class="est"><h3>Técnicas en preparación de bebidas a base de café</h3><p>SENA, Pereira · 2015 – 2020</p></div>
+      <div class="est"><h3>Bachiller académico</h3><p>I.E. Aquilino Bedoya, Pereira · 2003</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Referencias</h2>
+    <div class="estudios">
+      <div class="ref"><h3>Jaime Giraldo</h3><p>Jefe de Calidades</p></div>
+      <div class="ref"><h3>Alejandra Silva</h3><p>Fotógrafa y comerciante</p></div>
+      <div class="ref"><h3>Andrés Felipe</h3><p>Estudiante</p></div>
+    </div>
+  </section>
+
+  <footer>Alexander Peña Gaitán · Hoja de vida</footer>
+</div>
+<script>
+(function(){
+  var b=document.getElementById('tema'), r=document.documentElement;
+  function oscuro(){var t=r.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+  function pinta(){b.textContent=oscuro()?'Modo claro':'Modo oscuro'}
+  try{var g=localStorage.getItem('tema');if(g)r.setAttribute('data-theme',g)}catch(e){}
+  pinta();
+  b.addEventListener('click',function(){var n=oscuro()?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}pinta()});
+})();
+</script>
+</body>
+</html>
